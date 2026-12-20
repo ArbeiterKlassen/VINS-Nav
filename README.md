@@ -1043,4 +1043,6 @@ Technical deep-dive (Chinese):
 
 ## License
 
-MIT
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)
+
+This license applies only to original work the project authors have the right to relicense. Third-party code, dependencies, assets and separately licensed material retain their own terms and notices.
