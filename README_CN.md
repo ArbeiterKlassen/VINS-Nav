@@ -1004,6 +1004,6 @@ EGO-Planner 栈（启动测试数据；完整闭环导航效果取决于 VIO 质
 
 ## 许可证
 
-[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)
+[MIT + No Capture (MITNC-1.1)](LICENSE)
 
 本许可仅适用于仓库权利人有权重新授权的原创部分。第三方代码、依赖、素材及另有声明的内容保留各自的许可和署名。
